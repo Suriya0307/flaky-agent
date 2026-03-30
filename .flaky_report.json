@@ -1,0 +1,45 @@
+{
+  "version": "0.1.0",
+  "generated_at_utc": "2026-03-29T18:54:56+00:00",
+  "findings": [
+    {
+      "test_name": "tests.test_payments::test_charge",
+      "risk_score": 0.5,
+      "risk_level": "medium",
+      "failure_rate": 1.0,
+      "run_count": 10,
+      "time_mean": 0.18,
+      "time_variance": 0.0,
+      "pattern_flag": 0.0,
+      "last_status": "fail",
+      "last_message": "AssertionError: expected status 200",
+      "ai_root_cause": "The test is failing because the API call to charge is not returning the expected status 200, likely due to timing issues or external factors affecting the response time.",
+      "ai_suggested_fix": "- Use explicit waits to ensure the API response is ready before checking its status.\n- If the API is external and unpredictable, consider using mocking to simulate the response.",
+      "ai_patch_unified_diff": "```diff\ndiff --git a/tests/test_payments.py b/tests/test_payments.py\n--- a/tests/test_payments.py\n+++ b/tests/test_payments.py\n@@ -25,7 +25,7 @@ def test_charge():\n     headers = {\n         'Content-Type': 'application/json',\n     }\n-    response = requests.post(charge_url, data=data, headers=headers)\n+    response = WebDriverWait(driver, 10).until(EC.element_to_be_clickable((By.ID, 'response')))\n \n     assert response.status_code == 200, \"expected status 200\"\n \ndiff --git a/utils/test_utils.py b/utils/test_utils.py\nnew file mode 100644\nindex 0000000..a849e5b\n--- /dev/null\n+++ b/utils/test_utils.py\n@@ -0,0 +1,5 @@\n+from selenium.webdriver.support.ui import WebDriverWait\n+from selenium.webdriver.support import expected_conditions as EC\n+import time\n+\n+wait = WebDriverWait(driver, 10)\n```\n\nNote: Make sure `driver` is defined and initialized properly in your test environment. The `utils/test_utils.py` file assumes you are using a WebDriver for external API interaction, which might be a simplification. Adjust the import and driver initialization as per your testing framework (e.g., PyTest with Selenium)."
+    },
+    {
+      "test_name": "tests.test_auth::test_login",
+      "risk_score": 0.0,
+      "risk_level": "low",
+      "failure_rate": 0.0,
+      "run_count": 10,
+      "time_mean": 0.1,
+      "time_variance": 0.0,
+      "pattern_flag": 0.0,
+      "last_status": "pass",
+      "last_message": null
+    },
+    {
+      "test_name": "tests.test_auth::test_logout",
+      "risk_score": 0.0,
+      "risk_level": "low",
+      "failure_rate": 0.0,
+      "run_count": 10,
+      "time_mean": 0.05,
+      "time_variance": 0.0,
+      "pattern_flag": 0.0,
+      "last_status": "pass",
+      "last_message": null
+    }
+  ]
+}
