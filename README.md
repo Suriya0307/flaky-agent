@@ -1,4 +1,4 @@
-# 🧪⚡ **Flaky X-Ray Agent**
+#  🧪⚡ **Flaky X-Ray Agent**
 
 **AI-Powered Flaky Test Detection • VS Code Extension • Smart Debugging Assistant**
 
@@ -16,9 +16,9 @@
 
 ## 🚀 Overview
 
-**FlakyTest X-Ray Agent** is an AI-powered developer assistant that helps you:
+## **Flaky X-Ray Agent** is an AI-powered developer assistant that helps you:
 
-* 🔍 Detect flaky tests automatically
+* Detect flaky tests automatically
 * 📊 Analyze test history intelligently
 * 🤖 Explain failures using AI
 * 💬 Chat with your test failures
@@ -52,7 +52,70 @@ FlakyTest X-Ray introduces:
 
 ---
 
+### 🚀 Available on VS Code Marketplace
+
+## You can now install FlakyTest X-Ray Agent directly from the Visual Studio Code Marketplace:
+
+
+
+👉 https://marketplace.visualstudio.com/items?itemName=Flaky-agent.flakytest-xray
+
+
+
+
+
+
+
+
+
+
+
+
+
+<img width="1291" height="894" alt="image" src="https://github.com/user-attachments/assets/9db555f5-3645-4e62-98b6-c34c44a5c37d" />
+
+
+
+
+
+
+
+
+
+
+
+
+
+## ⚡ Quick Install
+
+* Open VS Code
+* Go to Extensions (Ctrl + Shift + X)
+* Search:
+* Flaky X-Ray
+* Click Install
+* Start Using
+
+
+
+
+
+
+
+<img width="1600" height="950" alt="image" src="https://github.com/user-attachments/assets/21d712ce-ee6b-4589-bb69-9d1e06acd693" />
+
+
+
+
+
+
+
+
+
+
+
 ## 🎯 Core Experience
+
+
 
 1. Run your tests → generate JUnit XML
 2. Open VS Code sidebar
@@ -64,6 +127,9 @@ FlakyTest X-Ray introduces:
 ---
 
 ## 🧠 AI + Analysis Pipeline
+
+
+
 
 ### 📄 1. Test Parsing
 
@@ -94,19 +160,29 @@ FlakyTest X-Ray introduces:
 
 ## 🏗️ System Architecture
 
-```
-VS Code Extension (UI)
-        ↓
-FastAPI Backend (Render)
-        ↓
-Test Analysis Engine
-        ↓
-AI Model (HuggingFace)
-        ↓
-GitHub API (User Token)
-```
 
----
+
+
+
+
+
+
+
+
+<img width="1831" height="1186" alt="diagram-export-30-03-2026-23_31_20" src="https://github.com/user-attachments/assets/3d1b242b-1b5a-4cc0-802b-e11296973a8f" />
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 📂 Project Structure
 
@@ -233,7 +309,45 @@ Optional → Post PR comment
 
 ## 📸 Screenshots
 
-> Add your screenshots here (VS Code UI, results, chat)
+
+
+
+
+<img width="1920" height="1140" alt="image" src="https://github.com/user-attachments/assets/13a02f3c-e49c-446b-9f81-6c6be0fbbec9" />
+
+
+
+
+
+
+
+
+
+
+
+## CHATBOT 
+
+
+
+
+
+
+
+
+
+<img width="1920" height="1140" alt="image" src="https://github.com/user-attachments/assets/35b6b7b1-b005-4b53-9d45-02e797a7f03c" />
+
+
+
+
+
+
+
+
+
+
+
+
 
 ---
 
@@ -253,6 +367,7 @@ git checkout -b feature/new-feature
 
 * GitHub: https://github.com/Suriya0307
 * Email: [sksuriya0307@gmail.com](mailto:sksuriya0307@gmail.com)
+* linkedin : https://www.linkedin.com/in/suriyask/
 
 ---
 
