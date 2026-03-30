@@ -2,8 +2,10 @@
   "name": "flakytest-xray",
   "displayName": "Flaky X-Ray",
   "description": "Developer assistant that detects flaky tests, explains issues using AI, and automates PR comments.",
-  "version": "1.0.0",
-  "publisher": "flakytest",
+  "version": "1.0.1",
+  "publisher": "flaky-agent",
+  "icon": "media/logo.png",
+  
   "repository": {
     "type": "git",
     "url": "https://github.com/flakytest/xray-agent.git"
@@ -25,7 +27,7 @@
         {
           "id": "flakytest-xray-sidebar-view",
           "title": "Flaky X-Ray",
-          "icon": "$(beaker)"
+          "icon": "media/logo.png"
         }
       ]
     },
@@ -35,7 +37,7 @@
           "type": "webview",
           "id": "flakytest-xray-sidebar",
           "name": "Analysis & Chat",
-          "icon": "$(beaker)"
+          "icon": "media/logo.png"
         }
       ]
     },

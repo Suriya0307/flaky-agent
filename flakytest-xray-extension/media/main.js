@@ -1,5 +1,6 @@
 (function () {
     const vscode = acquireVsCodeApi();
+    const BASE_URL = "https://flaky-agent.onrender.com";
 
     let currentFindings = [];
     let state = {
@@ -72,7 +73,7 @@
         detailsPanel.classList.add('hidden');
         
         try {
-            const response = await fetch('http://localhost:8000/run-analysis', {
+            const response = await fetch(`${BASE_URL}/run-analysis`, {
                 method: 'POST',
                 headers: { 'Content-Type': 'application/json' },
                 body: JSON.stringify({ 
@@ -152,7 +153,7 @@
         const token = ghTokenInput.value || '';
         
         try {
-            const response = await fetch('http://localhost:8000/chat', {
+            const response = await fetch(`${BASE_URL}/chat`, {
                 method: 'POST',
                 headers: { 'Content-Type': 'application/json' },
                 body: JSON.stringify({
@@ -215,7 +216,7 @@
                 commentBody += "This test is marked as flaky.";
             }
 
-            const response = await fetch('http://localhost:8000/post-comment', {
+            const response = await fetch(`${BASE_URL}/post-comment`, {
                 method: 'POST',
                 headers: { 'Content-Type': 'application/json' },
                 body: JSON.stringify({
